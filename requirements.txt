@@ -1,0 +1,11 @@
+ollama
+langchain
+langchain-ollama
+langchain-community
+langchain-chroma
+chromadb
+watchdog
+pypdf
+pydantic
+streamlit
+pandas

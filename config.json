@@ -1,0 +1,9 @@
+{
+    "workspace_path": "~/Documents/ollama/workspace",
+    "model_name": "llama3.1:8b",
+    "num_workers": 1,
+    "chunk_size": 1000,
+    "chunk_overlap": 100,
+    "debug": false,
+    "retry_attempts": 3
+}
